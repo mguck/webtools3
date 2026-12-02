@@ -1,1 +1,161 @@
-something interesting
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WebTools3 — Free Online Calculators & Practical Tools</title>
+<meta name="description" content="Free, no-signup calculators and tools for home improvement, personal finance, kitchen cooking, and tire sizing. Accurate answers in seconds.">
+<link rel="canonical" href="https://webtools3.com/">
+<style>
+  :root{
+    --ink:#101620; --body:#46536a; --muted:#7d8798;
+    --line:#e4e8ef; --bg:#f7f9fc; --card:#fff;
+    --navy:#1e3a5f; --gold:#c9962f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header{border-bottom:1px solid var(--line);background:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:baseline;gap:2px;font-weight:700;font-size:19px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+  .brand span{color:var(--gold)}
+  .nav-links{display:flex;gap:24px;font-size:14px}
+  .nav-links a{color:var(--body);text-decoration:none}
+  .nav-links a:hover{color:var(--navy)}
+
+  .hero{padding:72px 0 56px;max-width:720px}
+  .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:16px}
+  h1{font-size:44px;line-height:1.15;letter-spacing:-.03em;font-weight:700;margin-bottom:20px}
+  .hero p{font-size:17px;color:var(--body);max-width:600px}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:24px}
+  .card{
+    display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:26px 24px 22px;text-decoration:none;color:inherit;
+    transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--navy);
+    opacity:0;transition:opacity .18s ease;
+  }
+  .card:hover{border-color:#cfd8e6;box-shadow:0 6px 24px rgba(16,22,32,.07);transform:translateY(-2px)}
+  .card:hover::before{opacity:1}
+  .cat{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .card h2{font-size:18px;letter-spacing:-.01em;margin:8px 0 8px;font-weight:650}
+  .card p{font-size:13.5px;color:var(--body);line-height:1.6}
+  .count{margin-top:14px;font-size:12.5px;color:var(--muted)}
+  .count b{color:var(--navy);font-weight:600}
+  .card.span2{grid-column:span 2}
+
+  .note{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);
+    border-radius:6px;padding:18px 22px;margin:28px 0 40px;font-size:14px;color:var(--body)}
+
+  footer{border-top:1px solid var(--line);background:#fff;padding:28px 0;margin-top:16px}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+  .foot a{color:var(--muted);text-decoration:none;margin-left:18px}
+  .foot a:hover{color:var(--navy)}
+
+  @media(max-width:900px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .card.span2{grid-column:span 2}
+    h1{font-size:34px}
+  }
+  @media(max-width:620px){
+    .grid{grid-template-columns:1fr}
+    .card.span2{grid-column:span 1}
+    .nav-links{display:none}
+    h1{font-size:29px}
+    .hero{padding:48px 0 36px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">WebTools<span>3</span></a>
+    <nav class="nav-links">
+      <a href="#tools">All tools</a>
+      <a href="https://diy.webtools3.com/">Home</a>
+      <a href="https://finance.webtools3.com/">Finance</a>
+      <a href="https://kitchencalc.webtools3.com/">Kitchen</a>
+      <a href="https://tire.webtools3.com/">Tires</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">Free · No signup · No paywall</div>
+    <h1>Calculators that give you a number you can actually use.</h1>
+    <p>Everything here answers one question fast: how much material, how much money, how much time, what size. No account, no email, no upsell.</p>
+  </section>
+
+  <section class="grid" id="tools">
+
+    <a class="card span2" href="https://diy.webtools3.com/">
+      <div class="cat">Home &amp; DIY</div>
+      <h2>HomeCalc Pro</h2>
+      <p>Paint, concrete, flooring, tile, drywall, mulch, gravel, fence and sod — estimate materials before you drive to the store.</p>
+      <div class="count"><b>13</b> calculators</div>
+    </a>
+
+    <a class="card" href="https://finance.webtools3.com/">
+      <div class="cat">Money</div>
+      <h2>FinanceCalc Hub</h2>
+      <p>Mortgage, retirement, debt payoff, compound interest, rent vs buy.</p>
+      <div class="count"><b>19</b> calculators</div>
+    </a>
+
+    <a class="card" href="https://kitchencalc.webtools3.com/">
+      <div class="cat">Kitchen</div>
+      <h2>KitchenCalc</h2>
+      <p>Convert oven recipes to air fryer, rice cooker and Instant Pot times and temperatures.</p>
+      <div class="count"><b>12</b> converters</div>
+    </a>
+
+    <a class="card" href="https://tire.webtools3.com/">
+      <div class="cat">Automotive</div>
+      <h2>TireFit Pro</h2>
+      <p>Look up OEM tire sizes, compare two sizes side by side, check pressure and rotation.</p>
+      <div class="count"><b>6</b> tools</div>
+    </a>
+
+    <a class="card" href="/guide/crimsondesert/">
+      <div class="cat">Game guides</div>
+      <h2>Crimson Desert</h2>
+      <p>Beginner walkthrough in twelve chapters — skills, gear and the parts the game never explains.</p>
+      <div class="count"><b>12</b> chapters</div>
+    </a>
+
+  </section>
+
+  <div class="note">
+    <strong>Why this exists.</strong> Most calculator sites bury the answer under ads and newsletter popups. These don't. Every tool runs entirely in your browser — your numbers never leave the page.
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 WebTools3</div>
+    <div>
+      <a href="https://diy.webtools3.com/privacy-policy">Privacy</a>
+      <a href="https://diy.webtools3.com/terms-of-service">Terms</a>
+      <a href="https://diy.webtools3.com/affiliate-disclosure">Affiliate disclosure</a>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"WebTools3","url":"https://webtools3.com/","description":"Free online calculators for home improvement, personal finance, kitchen cooking and tire sizing."}
+</script>
+
+
+</body>
+</html>
