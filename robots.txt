@@ -34,4 +34,3 @@ User-agent: PetalBot
 Disallow: /
 
 Sitemap: https://webtools3.com/sitemap.xml
-Sitemap: https://webtools3.com/guide/crimsondesert/sitemap.xml
