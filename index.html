@@ -56,6 +56,15 @@
   .note{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);
     border-radius:6px;padding:18px 22px;margin:28px 0 40px;font-size:14px;color:var(--body)}
 
+  .index{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 28px;
+    padding:36px 0 44px;border-top:1px solid var(--line);margin-top:8px}
+  .index h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);
+    font-weight:600;margin-bottom:14px}
+  .index ul{list-style:none}
+  .index li{font-size:14px;line-height:1.9}
+  .index li a{color:var(--body);text-decoration:none;border-bottom:1px solid transparent}
+  .index li a:hover{color:var(--navy);border-bottom-color:#cfd8e6}
+
   footer{border-top:1px solid var(--line);background:#fff;padding:28px 0;margin-top:16px}
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
   .foot a{color:var(--muted);text-decoration:none;margin-left:18px}
@@ -64,11 +73,13 @@
   @media(max-width:900px){
     .grid{grid-template-columns:repeat(2,1fr)}
     .card.span2{grid-column:span 2}
+    .index{grid-template-columns:repeat(2,1fr);gap:26px}
     h1{font-size:34px}
   }
   @media(max-width:620px){
     .grid{grid-template-columns:1fr}
     .card.span2{grid-column:span 1}
+    .index{grid-template-columns:1fr 1fr;gap:22px}
     .nav-links{display:none}
     h1{font-size:29px}
     .hero{padding:48px 0 36px}
@@ -127,13 +138,59 @@
       <div class="count"><b>6</b> tools</div>
     </a>
 
-    <a class="card" href="/guide/crimsondesert/">
-      <div class="cat">Game guides</div>
-      <h2>Crimson Desert</h2>
-      <p>Beginner walkthrough in twelve chapters — skills, gear and the parts the game never explains.</p>
-      <div class="count"><b>12</b> chapters</div>
-    </a>
+  </section>
 
+  <section class="index">
+    <div>
+      <h3>Home &amp; DIY</h3>
+      <ul>
+        <li><a href="https://diy.webtools3.com/tile-calculator">Tile calculator</a></li>
+        <li><a href="https://diy.webtools3.com/concrete-calculator">Concrete calculator</a></li>
+        <li><a href="https://diy.webtools3.com/paint-calculator">Paint calculator</a></li>
+        <li><a href="https://diy.webtools3.com/flooring-calculator">Flooring calculator</a></li>
+        <li><a href="https://diy.webtools3.com/drywall-calculator">Drywall calculator</a></li>
+        <li><a href="https://diy.webtools3.com/mulch-calculator">Mulch calculator</a></li>
+        <li><a href="https://diy.webtools3.com/gravel-calculator">Gravel calculator</a></li>
+        <li><a href="https://diy.webtools3.com/fence-calculator">Fence calculator</a></li>
+        <li><a href="https://diy.webtools3.com/sod-calculator">Sod calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Money</h3>
+      <ul>
+        <li><a href="https://finance.webtools3.com/mortgage-calculator">Mortgage calculator</a></li>
+        <li><a href="https://finance.webtools3.com/loan-calculator">Loan calculator</a></li>
+        <li><a href="https://finance.webtools3.com/401k-calculator">401(k) calculator</a></li>
+        <li><a href="https://finance.webtools3.com/retirement-calculator">Retirement calculator</a></li>
+        <li><a href="https://finance.webtools3.com/debt-payoff-calculator">Debt payoff calculator</a></li>
+        <li><a href="https://finance.webtools3.com/compound-interest-calculator">Compound interest</a></li>
+        <li><a href="https://finance.webtools3.com/rent-vs-buy-calculator">Rent vs buy</a></li>
+        <li><a href="https://finance.webtools3.com/net-worth-calculator">Net worth</a></li>
+        <li><a href="https://finance.webtools3.com/tip-calculator">Tip calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kitchen</h3>
+      <ul>
+        <li><a href="https://kitchencalc.webtools3.com/air-fryer-converter">Air fryer converter</a></li>
+        <li><a href="https://kitchencalc.webtools3.com/instant-pot-converter">Instant Pot converter</a></li>
+        <li><a href="https://kitchencalc.webtools3.com/slow-cooker-converter">Slow cooker converter</a></li>
+        <li><a href="https://kitchencalc.webtools3.com/microwave-converter">Microwave converter</a></li>
+        <li><a href="https://kitchencalc.webtools3.com/rice-cooker-ratio">Rice cooker ratio</a></li>
+        <li><a href="https://kitchencalc.webtools3.com/sous-vide-calculator">Sous vide times</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Automotive</h3>
+      <ul>
+        <li><a href="https://tire.webtools3.com/tire-size/">Tire size by vehicle</a></li>
+        <li><a href="https://tire.webtools3.com/compare">Compare two tire sizes</a></li>
+        <li><a href="https://tire.webtools3.com/lookup">Look up a size</a></li>
+        <li><a href="https://tire.webtools3.com/tire-size/225-65r17">225/65R17</a></li>
+        <li><a href="https://tire.webtools3.com/tire-size/235-60r18">235/60R18</a></li>
+        <li><a href="https://tire.webtools3.com/methodology">How sizes are verified</a></li>
+      </ul>
+    </div>
   </section>
 
   <div class="note">
